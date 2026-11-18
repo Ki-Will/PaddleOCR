@@ -18,6 +18,8 @@ import sys
 from .._utils.cli import str2bool
 from .client import PaddleOCRClient
 from .models import (
+import utils.transport
+import utils.session
     Model,
     OCROptions,
     PaddleOCRVLOptions,
